@@ -1,0 +1,14 @@
+produit_id,nom_produit,categorie,prix_unitaire
+P001,Casque audio,Électronique,349.00
+P002,Clavier,Électronique,199.00
+P003,Souris,Électronique,89.00
+P004,Écran 24 pouces,ÉLECTRONIQUE,1290.00
+P005,Lampe de bureau,Maison,159.00
+P006,Bouilloire,Maison,229.00
+P007,Coussin,Maison,79.00
+P008,Tapis de yoga,SPORT,149.00
+P009,Gourde,Sport,59.00
+P010,Haltères 5 kg,Sport,189.00
+P011,Roman,Livres,95.00
+P012,Guide Python,LIVRES,320.00
+P013,BD,Livres,110.00

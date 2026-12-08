@@ -1,0 +1,61 @@
+version: 2
+
+models:
+  - name: dim_client
+    description: Dimension client.
+    columns:
+      - name: client_id
+        description: Identifiant métier du client.
+        tests: [unique, not_null]
+
+  - name: dim_produit
+    description: Dimension produit avec sa catégorie et son prix unitaire.
+    columns:
+      - name: produit_id
+        tests: [unique, not_null]
+      - name: categorie
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Électronique", "Maison", "Sport", "Livres"]
+
+  - name: dim_date
+    description: Calendrier (un jour par ligne) couvrant la période des ventes.
+    columns:
+      - name: date_jour
+        tests: [unique, not_null]
+
+  - name: fct_ventes
+    description: Table de faits, une ligne par vente (grain = vente_id), chargée en incrémental.
+    columns:
+      - name: vente_id
+        tests: [unique, not_null]
+      - name: client_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_client')
+                field: client_id
+      - name: produit_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_produit')
+                field: produit_id
+      - name: date_vente
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_jour
+      - name: montant
+        description: quantite × prix_unitaire.
+        tests: [not_null]
+
+  - name: rpt_ca_journalier_categorie
+    description: Chiffre d'affaires par jour et par catégorie, hors ventes annulées, avec cumul.
+    columns:
+      - name: chiffre_affaires
+        tests: [not_null]

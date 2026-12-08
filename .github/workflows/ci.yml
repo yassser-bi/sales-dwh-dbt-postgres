@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: dwh
+          POSTGRES_PASSWORD: dwh
+          POSTGRES_DB: dwh
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U dwh -d dwh"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      POSTGRES_HOST: localhost
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: dwh
+      POSTGRES_PASSWORD: dwh
+      POSTGRES_DB: dwh
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Charger les CSV dans raw
+        run: python ingestion/load_raw.py
+
+      - name: dbt build (modèles + tests)
+        run: dbt build --project-dir dbt --profiles-dir dbt
+
+      - name: Relancer le chargement (idempotence) puis dbt build
+        run: |
+          python ingestion/load_raw.py
+          dbt build --project-dir dbt --profiles-dir dbt
+
+      - name: Tests Python
+        run: pytest -q

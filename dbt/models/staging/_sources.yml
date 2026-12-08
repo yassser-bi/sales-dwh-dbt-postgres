@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Fichiers CSV chargés tels quels par ingestion/load_raw.py (toutes les colonnes en texte).
+    schema: raw
+    tables:
+      - name: clients
+        description: Export des clients.
+      - name: produits
+        description: Catalogue produits.
+      - name: ventes
+        description: Lignes de vente, un fichier par mois. Une vente peut être renvoyée avec un statut mis à jour.
+      - name: load_log
+        description: Journal des fichiers chargés (empreinte SHA-256, nombre de lignes).

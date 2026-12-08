@@ -1,0 +1,62 @@
+client_id,nom,email,ville,date_inscription
+C0001,  Omar Alaoui ,omar.alaoui1@exemple.ma,Agadir,2025-05-21
+C0002,  Youssef El Idrissi ,youssef.elidrissi2@exemple.ma,casablanca,2025-02-22
+C0003,  Lina Benali ,lina.benali3@exemple.ma,Fès,2025-08-05
+C0004,  Yasmine Alaoui ,yasmine.alaoui4@exemple.ma,Rabat,2025-04-22
+C0005,  Youssef Alaoui ,youssef.alaoui5@exemple.ma,Fès,2025-04-12
+C0006,  Lina Naciri ,lina.naciri6@exemple.ma,casablanca,2025-08-18
+C0007,  Adam Fassi ,ADAM.FASSI7@EXEMPLE.MA,Oujda,2025-01-04
+C0008,  Salma Naciri ,salma.naciri8@exemple.ma,TANGER,2025-05-23
+C0009,  Salma El Idrissi ,salma.elidrissi9@exemple.ma,Oujda,2025-06-22
+C0010,  Omar Benali ,omar.benali10@exemple.ma, Marrakech,2025-02-19
+C0011,  Karim Haddad ,karim.haddad11@exemple.ma,Fès,2025-05-16
+C0012,  Yasmine Tazi ,yasmine.tazi12@exemple.ma,Fès,2025-03-05
+C0013,  Nora Benali ,nora.benali13@exemple.ma,Fès,2025-05-31
+C0014,  Adam Haddad ,ADAM.HADDAD14@EXEMPLE.MA,Fès,2025-04-09
+C0015,  Omar Alaoui ,omar.alaoui15@exemple.ma,Agadir,2025-04-27
+C0016,  Imane Benali ,imane.benali16@exemple.ma,Oujda,2025-04-30
+C0017,  Omar Naciri ,omar.naciri17@exemple.ma,TANGER,2025-08-21
+C0018,  Karim Chraibi ,karim.chraibi18@exemple.ma,TANGER,2025-07-01
+C0019,  Youssef Fassi ,youssef.fassi19@exemple.ma,Agadir,2025-12-16
+C0020,  Omar Chraibi ,omar.chraibi20@exemple.ma,Fès,2025-05-06
+C0021,  Salma Tazi ,SALMA.TAZI21@EXEMPLE.MA, Marrakech,2025-05-19
+C0022,  Lina El Idrissi ,lina.elidrissi22@exemple.ma,Agadir,2025-06-16
+C0023,  Yasmine El Idrissi ,yasmine.elidrissi23@exemple.ma,Oujda,2025-01-17
+C0024,  Karim Naciri ,karim.naciri24@exemple.ma,TANGER,2025-02-03
+C0025,  Youssef Haddad ,youssef.haddad25@exemple.ma,casablanca,2025-12-02
+C0026,  Hamza Naciri ,hamza.naciri26@exemple.ma,Agadir,2025-08-23
+C0027,  Salma Fassi ,salma.fassi27@exemple.ma,casablanca,2025-05-07
+C0028,  Lina Fassi ,LINA.FASSI28@EXEMPLE.MA,Agadir,2025-10-27
+C0029,  Nora Naciri ,nora.naciri29@exemple.ma,TANGER,2025-04-23
+C0030,  Salma Tazi ,salma.tazi30@exemple.ma,Rabat,2025-01-25
+C0031,  Omar Chraibi ,omar.chraibi31@exemple.ma,Agadir,2025-03-23
+C0032,  Nora Benali ,nora.benali32@exemple.ma, Marrakech,2025-07-15
+C0033,  Adam Tazi ,adam.tazi33@exemple.ma,Fès,2025-05-09
+C0034,  Lina Alaoui ,lina.alaoui34@exemple.ma,Agadir,2025-02-28
+C0035,  Lina Fassi ,LINA.FASSI35@EXEMPLE.MA,Oujda,2025-11-25
+C0036,  Karim Benali ,karim.benali36@exemple.ma,TANGER,2025-08-11
+C0037,  Salma Tazi ,salma.tazi37@exemple.ma,Rabat,2025-05-15
+C0038,  Lina Chraibi ,lina.chraibi38@exemple.ma,Fès,2025-02-24
+C0039,  Imane El Idrissi ,imane.elidrissi39@exemple.ma,casablanca,2025-07-11
+C0040,  Salma Alaoui ,salma.alaoui40@exemple.ma,Fès,2025-06-15
+C0041,  Hamza Alaoui ,hamza.alaoui41@exemple.ma,Rabat,2025-07-05
+C0042,  Imane El Idrissi ,IMANE.ELIDRISSI42@EXEMPLE.MA,Rabat,2025-05-04
+C0043,  Adam Benali ,adam.benali43@exemple.ma,Rabat,2025-09-06
+C0044,  Omar Chraibi ,omar.chraibi44@exemple.ma,casablanca,2025-12-04
+C0045,  Hamza Chraibi ,hamza.chraibi45@exemple.ma,TANGER,2025-09-28
+C0046,  Adam Naciri ,adam.naciri46@exemple.ma,casablanca,2025-10-04
+C0047,  Youssef Fassi ,youssef.fassi47@exemple.ma, Marrakech,2025-12-10
+C0048,  Karim Tazi ,karim.tazi48@exemple.ma,Fès,2025-08-20
+C0049,  Omar El Idrissi ,OMAR.ELIDRISSI49@EXEMPLE.MA,casablanca,2025-02-02
+C0050,  Karim Alaoui ,karim.alaoui50@exemple.ma,Fès,2025-10-11
+C0051,  Youssef El Idrissi ,youssef.elidrissi51@exemple.ma,Rabat,2025-02-06
+C0052,  Yasmine El Idrissi ,yasmine.elidrissi52@exemple.ma,Rabat,2025-01-17
+C0053,  Karim Benali ,karim.benali53@exemple.ma,Fès,2025-05-02
+C0054,  Imane Tazi ,imane.tazi54@exemple.ma,casablanca,2025-10-04
+C0055,  Salma Tazi ,salma.tazi55@exemple.ma,casablanca,2025-08-31
+C0056,  Nora El Idrissi ,NORA.ELIDRISSI56@EXEMPLE.MA,Rabat,2025-02-19
+C0057,  Nora Haddad ,nora.haddad57@exemple.ma, Marrakech,2025-07-30
+C0058,  Hamza Alaoui ,hamza.alaoui58@exemple.ma,Agadir,2025-12-01
+C0059,  Omar Alaoui ,omar.alaoui59@exemple.ma, Marrakech,2025-06-23
+C0060,  Omar El Idrissi ,omar.elidrissi60@exemple.ma,casablanca,2025-04-08
+C0004,  Yasmine Alaoui ,yasmine.alaoui4@exemple.ma,Rabat,2025-04-22

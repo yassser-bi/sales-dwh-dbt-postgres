@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_clients
+    description: Un client par ligne, nom et ville nettoyés, email en minuscules.
+    columns:
+      - name: client_id
+        tests: [unique, not_null]
+      - name: email
+        tests: [not_null]
+
+  - name: stg_produits
+    description: Un produit par ligne, catégories harmonisées.
+    columns:
+      - name: produit_id
+        tests: [unique, not_null]
+      - name: prix_unitaire
+        tests: [not_null]
+
+  - name: stg_ventes
+    description: Une ligne par vente (dernière version connue), lignes sans quantité écartées.
+    columns:
+      - name: vente_id
+        tests: [unique, not_null]
+      - name: statut
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["livree", "en_cours", "annulee"]
